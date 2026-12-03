@@ -1,0 +1,866 @@
+PROMPT DE PRODUÇÃO · COMO SURGE O VENTO?
+AnimationKit | Filme educativo em português brasileiro | 05:00 exatos | 1920 × 1080 | 60 fps
+
+MISSÃO
+Dirija e implemente o episódio “Como surge o vento?” usando o repositório https://github.com/Samuca291/Animacaokit como base técnica. A composição de entrega deve contar a história aqui descrita do primeiro ao último quadro. O texto entre INÍCIO DA LOCUÇÃO e FIM DA LOCUÇÃO é a única fala do filme. O mapa de entradas e a decupagem que vêm depois dele são instruções de direção. Nenhum título de bloco, timecode, comando de câmera ou descrição de som é falado.
+
+A primeira ação da equipe de produção é clonar o repositório numa cópia local e iniciar a contagem de tempo. Confira a estrutura, o ponto de entrada, o motor efetivamente usado, os assets e rigs disponíveis, as dependências, o lockfile e os comandos reais de instalação, execução, prévia e render. Reutilize o que servir ao episódio. Crie uma composição identificável para este filme e faça com que ela seja a composição reproduzida pela entrega. Trabalhe em cópia ou branch dedicada. A autorização é para edição e testes locais; publicação, push, assinatura ou serviços pagos exigem autorização específica. Preserve credenciais e arquivos de ambiente.
+
+Mantenha a janela de execução do projeto em 43 a 50 minutos, contados da clonagem. De 0 a 5 min: clonagem e inventário. De 5 a 12: referências presentes, testes de base, blocagem e duração da voz. De 12 a 32: construir a animação, priorizando o percurso completo, o gancho, a demonstração da bexiga e a revelação de circulação. De 32 a 40: integração de voz, trilha, texturas, prévias e correções. De 40 a 43: verificar começo, viradas e encerramento. De 43 a 50: testes produtivos, correções e relatório. Mantenha uma única contagem e limite o escopo de melhorias opcionais à margem disponível. Se o ambiente, a voz ou o render completo impedirem a entrega no limite, informe o que realmente foi produzido e testado. Registre o tempo real.
+
+DIREÇÃO DO EPISÓDIO
+O mistério começa no rosto de Lume: você vê uma fita apontar para a direita, mas ainda não sabe o que a empurrou. O primeiro indício vem do mar, o segundo cabe numa mão e o terceiro só aparece quando a câmera sobe acima do farol. A resposta à pergunta “se sobe, por que bate de lado?” deve funcionar com o som desligado. Volte ao enquadramento inicial no fim, quando uma pena, uma franja e uma bandeira já bastam para o público reconhecer o vento.
+
+Lume é uma ave litorânea original, pequena, de corpo azul-ardósia, bico curto de ponta clara e boné violeta com uma fita coral presa à aba. As asas têm três pontas articuladas que permitem pinçar a bexiga. Há um pequeno entalhe no lado de fora do boné para manter sua orientação. Voz de professor em off; a ave observa, experimenta e reage. A boca só faz a ação física que aparece, como soprar. Use o mesmo rig e os mesmos perfis nos retornos à praia.
+
+Faça uma enseada reconhecível. Mar e boia à ESQUERDA; areia, quiosque e farol à DIREITA; uma franja de guarda-sol entre a boia e o boné. No plano-mestre e em todos os perfis científicos, preserve essa geografia. De dia, o trajeto de superfície vai do mar à terra; o ramo ascendente fica sobre a terra; no alto, parte do ar se dirige ao mar. Para a noite favorável à inversão, troque o sentido da circulação e conserve a câmera do mesmo lado. Maré, ondas e vento são movimentos independentes. A fita permanece presa ao boné e a bexiga volta à bancada após a demonstração.
+
+Use azul profundo #09134B e violeta #6535A8 no enquadramento, ciano #22D7DA no ar relativamente fresco, âmbar #FF851D no ar relativamente quente, coral na fita e amarelo #FFD244 na bexiga. Para distinguir os fluxos, combine cor com posição, direção das setas e, na comparação entre noite e dia, tracejado. A seta representa movimento real apenas quando é identificada como trajetória. Nas comparações de pressão, as setas apontam para as faces da amostra e a resultante fica diferenciada. Raios de sol, força e trajetórias de ar devem ser reconhecíveis mesmo em tons de cinza.
+
+A câmera alterna três escalas: a da pele de Lume, a da experiência sobre a caixa e a do litoral inteiro. O eixo e os objetos de referência orientam as mudanças de escala. O humor nasce da tentativa de atravessar a areia quente e da reação à fita; deixe espaço para observação nos experimentos. Cada segundo abaixo indica um gesto, uma descoberta, uma reação ou uma decisão de sustentação. Não é uma ordem para cortar a cada segundo. Anime movimento contínuo, reserve os cortes para mudanças de ideia e mantenha o objeto importante dentro da área segura.
+
+FÍSICA A CONFERIR NO DESENHO
+• Na bexiga, o ar de dentro e o de fora exercem pressão. Mostre os impactos em muitas direções. Compare forças sobre áreas iguais. O jato aparece quando a abertura é liberada; a mão segura o gargalo durante a saída.
+• Compare pressão atmosférica à MESMA altura. O empurrão resultante aponta da região de maior para a de menor pressão. A demonstração local mostra essa força inicial; trajetórias de ventos em escala planetária podem sofrer desvios. O mesmo Sol aquece água e areia, e elas respondem em ritmos diferentes.
+• No detalhe da expansão, mantenha os mesmos seis marcadores dentro da parcela enquanto aumenta o espaço entre eles. Na etapa das colunas, passe a comparar a massa de ar em regiões fixas de base igual. Mostre a saída de parte do ar em altitude sobre a terra ANTES da queda de pressão na base. São dois desenhos que respondem a perguntas distintas.
+• Deixe a circulação noturna acontecer por elipse temporal e de forma condicional. Ao entardecer, as fitas perdem tensão primeiro. A inversão ocorre mais tarde, quando a água permanece relativamente mais quente. Indicadores são comparações qualitativas; dispense valores inventados. Identifique os diagramas como aproximações fora de escala.
+Referências de meteorologia para a equipe, fora da locução:
+NOAA / NWS · Pressão e força que põe o ar em movimento: https://www.weather.gov/crp/weather_education
+NOAA / NWS · Como o escoamento no alto afeta a pressão à superfície na brisa marítima: https://www.weather.gov/media/wrh/online_publications/TAs/ta9521.pdf
+NOAA / NWS · Brisas de mar e de terra, com os sentidos da circulação: https://www.weather.gov/media/owlie/scouts/Weather_Merit_Badge--A_concise_study_guide.pdf
+
+DIREÇÃO DE VOZ E MONTAGEM
+Modelo de leitura para o campo de estilo do Gemini TTS: “Fale em português brasileiro, como um professor conversando com uma pessoa na praia. Acolha a curiosidade nas perguntas. Ao falar da bexiga, use tom de experiência feita com as próprias mãos. No ‘se o ar quente sobe’, desacelere e deixe a pergunta suspensa. Retome a explicação com serenidade. Enfatize as palavras destacadas variando a inflexão, sem elevar o volume.”
+Use uma gravação autorizada deste roteiro, se disponível, ou uma geração autorizada compatível com o texto. As indicações <short pause> e <long pause> orientam a leitura; não são faladas nem impressas na tela. O título é pronunciado uma vez. Importe a tomada limpa e marque a forma de onda. O cronograma abaixo é uma montagem-alvo, não uma medição de uma gravação existente. Encaixe a voz por períodos/frases, grave novamente um trecho quando necessário e ancore os eventos-chave às palavras reais. Para fechar 300 segundos, distribua tempo de observação pelas comparações e demonstrações; preserve a cadência da voz e deixe a cauda final terminar até 05:00. Se a voz definitiva não estiver disponível, entregue o mapa de sincronismo como provisório e identifique a prévia como tal.
+
+INÍCIO DA LOCUÇÃO
+
+Como surge o vento?
+
+Imagine que você está na praia numa tarde de sol. A areia está tão quente que você apressa o passo até a beira da água. Quando chega lá, sente um vento fresco no rosto. Ele vem do mar. <short pause> Mas o que fez aquele ar sair de cima da água e vir justamente na sua direção?
+
+Vamos começar com uma bexiga de aniversário. Você enche a bexiga e segura a ponta. Lá dentro, o ar empurra a borracha em todas as direções. Esse empurrão por unidade de área é o que os cientistas chamam de pressão. Ao soltar a ponta, você sente um jato na mão. A pressão dentro da bexiga era maior que a pressão do lado de fora. Essa DIFERENÇA fez o ar sair.
+
+Na atmosfera, o ar também exerce pressão. A atmosfera é a camada de ar que envolve a Terra. Quando, à mesma altura, a pressão é maior de um lado do que do outro, o ar recebe um empurrão na direção do lado de menor pressão. O movimento do ar que sentimos é o vento.
+
+Agora voltemos à praia. De manhã, o Sol ilumina tanto a areia quanto o mar. Mas a areia costuma esquentar mais depressa que a água. A areia aquecida passa calor para o ar logo acima dela. Esse ar se expande, ou seja, passa a ocupar mais espaço. Fica menos denso que o ar mais fresco ao redor e tende a subir.
+
+Talvez você esteja pensando: se o ar quente sobe, por que o vento bate de LADO no meu rosto? <long pause>
+
+Acompanhe o caminho do ar. Sobre a areia, o ar aquecido sobe. Lá no alto, parte dele se espalha em direção ao mar. Com isso, diminui a quantidade de ar sobre aquele trecho de terra, e a pressão junto à areia cai um pouco. Perto da superfície do mar, a pressão fica relativamente maior. É essa diferença que empurra o ar mais fresco do mar para a praia. Quando ele passa por você, você sente a brisa marítima.
+
+E depois que o Sol se põe? <short pause> A terra costuma esfriar mais depressa que o mar. Se a água permanece mais quente que a terra, a circulação pode se inverter. Perto da superfície, o vento então sopra da terra para o mar. É a brisa terrestre.
+
+Então, como surge o vento? O Sol aquece a superfície da Terra de maneira desigual. Esse aquecimento ajuda a criar diferenças de pressão no ar. E é a diferença de pressão que põe o ar em movimento. Naquela tarde de praia, foi isso que você sentiu no rosto.
+
+FIM DA LOCUÇÃO
+
+GUIA DE ENTRADAS DA VOZ · relógio do filme
+Cada linha identifica uma frase pela sua abertura. O timecode é o alvo para a primeira palavra; as tags de pausa pertencem ao fim da frase anterior. O intervalo entre o fim natural de uma frase e a próxima entrada fica para a ação e o som ambiente. Os quadros podem ser ajustados no animatic à gravação, mantendo os blocos, a sequência causal e o total de 300 segundos.
+00:00  V00  Como surge o vento?
+00:03  V01  Imagine que você está na praia numa tarde…
+00:08  V02  A areia está tão quente que você apressa…
+00:18  V03  Quando chega lá, sente um vento fresco no…
+00:24  V04  Ele vem do mar.
+00:28  V05  Mas o que fez aquele ar sair de…
+00:40  V06  Vamos começar com uma bexiga de aniversário.
+00:45  V07  Você enche a bexiga e segura a ponta.
+00:51  V08  Lá dentro, o ar empurra a borracha em…
+00:59  V09  Esse empurrão por unidade de área é o…
+01:09  V10  Ao soltar a ponta, você sente um jato…
+01:17  V11  A pressão dentro da bexiga era maior que…
+01:26  V12  Essa DIFERENÇA fez o ar sair.
+01:33  V13  Na atmosfera, o ar também exerce pressão.
+01:38  V14  A atmosfera é a camada de ar que…
+01:45  V15  Quando, à mesma altura, a pressão é maior…
+02:03  V16  O movimento do ar que sentimos é o…
+02:10  V17  Agora voltemos à praia.
+02:14  V18  De manhã, o Sol ilumina tanto a areia…
+02:20  V19  Mas a areia costuma esquentar mais depressa que…
+02:26  V20  A areia aquecida passa calor para o ar…
+02:33  V21  Esse ar se expande, ou seja, passa a…
+02:40  V22  Fica menos denso que o ar mais fresco…
+02:51  V23  Talvez você esteja pensando: se o ar quente…
+03:04  V24  Acompanhe o caminho do ar.
+03:08  V25  Sobre a areia, o ar aquecido sobe.
+03:13  V26  Lá no alto, parte dele se espalha em…
+03:21  V27  Com isso, diminui a quantidade de ar sobre…
+03:34  V28  Perto da superfície do mar, a pressão fica…
+03:40  V29  É essa diferença que empurra o ar mais…
+03:51  V30  Quando ele passa por você, você sente a…
+03:59  V31  E depois que o Sol se põe?
+04:03  V32  A terra costuma esfriar mais depressa que o…
+04:12  V33  Se a água permanece mais quente que a…
+04:20  V34  Perto da superfície, o vento então sopra da…
+04:28  V35  É a brisa terrestre.
+04:32  V36  Então, como surge o vento?
+04:36  V37  O Sol aquece a superfície da Terra de…
+04:42  V38  Esse aquecimento ajuda a criar diferenças de pressão…
+04:47  V39  E é a diferença de pressão que põe…
+04:53  V40  Naquela tarde de praia, foi isso que você…
+05:00  Fim de imagem e som.
+
+DECUPAGEM · 300 MARCAS DE UM SEGUNDO
+Cada linha vai do timecode indicado até o próximo segundo, início incluído e fim excluído. Em 00:00 entram os frames 0–59. Em 04:59 entram os frames 17.940–17.999. 05:00 é o ponto de saída. Use as marcas V00–V40 para ajustar a sincronia da fala. Entre duas marcas, mantenha poses legíveis, movimento secundário e continuidade da câmera. Os kits descrevem elementos a gerar ou adaptar separadamente, com alpha e registro de pivô. Some a eles mar, luz e rig de Lume definidos no início. Texto e linhas de medida entram pelo motor de animação.
+
+A01 · A aba do boné  [00:00–00:20)
+Cenário: Praia, tarde. O mar fica à esquerda.
+Câmera: Primeiríssimo plano da fita, depois pés e plano médio.
+Paleta: Ciano de mar, coral e areia âmbar.
+Kit de arte: Fita costurada com duas dobras articuladas; perfil facial com penas de bochecha separadas; pé seco e pé molhado; areia com marcas de pouso.
+Som: Abra com tecido, acrescente pegadas secas e deixe a espuma abafar a última passada.
+00:00  Uma fita coral ocupa a tela inteira, estala para a direita e descobre, por uma fresta, um olho arregalado. Primeiro som: tecido ao vento.
+00:01  O olho segue a ponta da fita. A câmera recua o bastante para revelar que ela está amarrada ao boné de uma pequena ave marinha.
+00:02  A ponta passa sob as palavras “Como surge o vento?”. O título fica legível sobre o céu e a fita continua sua trajetória.
+00:03  A câmera desliza por baixo da aba e encontra o mar à esquerda, o farol ainda pequeno à direita. A narração convida o público à praia.
+00:04  O título se dissolve no céu. Lume entra da direita, de perfil, e escolhe com os olhos o caminho até a espuma.
+00:05  Uma concha em primeiro plano sai do quadro mais depressa que o farol. A diferença de velocidade dá profundidade à caminhada.
+00:06  A sombra curta do boné atravessa uma pequena pegada; Lume ergue o pé pela primeira vez.
+00:07  A câmera baixa à altura dos tornozelos. A areia seca ocupa o lado direito, a faixa de areia úmida desenha uma curva à esquerda.
+00:08  Um pé toca a areia clara, encolhe de repente, levanta três grãos. Um estalo seco de percussão acompanha o contato.
+00:09  O segundo pé já procura a sombra de uma concha antes de pousar. Os olhos, ainda visíveis em cima, medem o próximo passo.
+00:10  Lume tenta manter a dignidade num salto exageradamente curto. O corpo já parou quando a ponta da fita termina o arco.
+00:11  Um travelling lateral acompanha a corrida para a esquerda. Cada pegada tem uma forma ligeiramente diferente.
+00:12  Uma onda vem ao encontro dos pés. A câmera conserva o horizonte nivelado enquanto Lume freia.
+00:13  O primeiro pé toca a areia escura, úmida. O som seco da passada dá lugar a um ruído macio.
+00:14  O outro pé pousa. Pela primeira vez o corpo fica quieto o suficiente para que o espectador veja o movimento da fita sozinho.
+00:15  A espuma contorna os dedos, avança um palmo e recua; a fita continua apontando à direita mesmo quando a água volta.
+00:16  O bico solta o ar, os ombros descem. Um reflexo azul da água substitui o laranja sob o queixo.
+00:17  A câmera sobe do pé até a bochecha numa curva lenta. O som do mar abre espaço para a voz.
+00:18  Três pequenas penas do rosto se inclinam uma após a outra, do lado do mar para o lado da terra.
+00:19  Lume fecha os olhos e vira a face para a esquerda. A ponta da fita atravessa o sol fora de foco.
+
+A02 · A pista atravessa a praia  [00:20–00:40)
+Cenário: Mesma praia e mesmo eixo.
+Câmera: Plano médio e investigação ao nível da água.
+Paleta: Azul-petróleo, marfim e coral.
+Kit de arte: Boia listrada presa por cabo, bandeirola, franja de guarda-sol e cesto com bexiga amarela murcha. Escalas de perto, meio e longe.
+Som: Espacialize os três tecidos com sutileza; troque o tecido pela fricção leve da borracha no final.
+00:20  A fita desenrola até o comprimento completo. O coqueiro distante repete o gesto com menor amplitude.
+00:21  A câmera aproxima o rosto. Uma pena que tinha dobrado volta um pouco e se acomoda, sem novo corte.
+00:22  Lume abre só o olho voltado para o mar. Um ligeiro franzir do rosto transforma alívio em curiosidade.
+00:23  A asa se ergue até a bochecha para testar de onde vem o ar. A música deixa uma nota em suspenso.
+00:24  Na fala sobre o mar, o olhar aponta para a esquerda. O enquadramento se abre nessa direção.
+00:25  Uma bandeirola presa a uma boia se estica à direita ao longe; o rosto continua em primeiro plano.
+00:26  Uma tira de tecido num guarda-sol, a meia distância, aponta no mesmo sentido. A câmera alinha as duas com o boné.
+00:27  Na pausa, vemos durante um instante as três fitas em profundidade. Só se ouvem água e tecido.
+00:28  A câmera parte do boné para a esquerda, procurando a origem da brisa contra o sentido em que ela sopra.
+00:29  O guarda-sol passa pela lente e revela a linha de água. A pergunta prossegue em voz baixa.
+00:30  A sombra da boia sobe e desce na ondulação; a pequena bandeira continua apontando para a costa.
+00:31  Rente à água, o quadro acompanha as rugas finas da superfície. A câmera para antes de tocar a boia.
+00:32  O horizonte parece vazio. Ao fundo, Lume levanta uma asa, como quem pergunta de onde veio o empurrão.
+00:33  A boia inclina e volta. A bandeira permanece visível quando o casco já se endireitou.
+00:34  A câmera retorna o foco à praia, guardando a boia em silhueta no canto esquerdo.
+00:35  Lume imita a curva da bandeirola com uma ponta da asa e olha para o próprio cesto.
+00:36  Um pedaço amarelo de borracha aparece sob a toalha. A ponta da fita coral cai sobre o cesto e ressalta a descoberta.
+00:37  Lume apanha o objeto murcho com cuidado, ainda com uma expressão interrogativa.
+00:38  A borracha, achatada entre os dedos, deixa passar um pequeno feixe de luz. O amarelo toma o quadro.
+00:39  Por continuidade de forma, a dobra amarela reaparece sobre uma caixa de praia usada como bancada. O ruído do mar fica mais distante.
+
+A03 · O pequeno laboratório de praia  [00:40–01:00)
+Cenário: Bexiga presa à mão sobre caixa de madeira.
+Câmera: Macro lateral e corte esquemático da membrana.
+Paleta: Amarelo e ameixa.
+Kit de arte: Caixa de madeira, asa articulada de pinça, gargalo, bexiga de silhueta deformável, janela de corte da membrana e pontos móveis independentes.
+Som: Dois sopros humanos discretos; as colisões microscópicas são uma convenção visual e não precisam de ruído individual.
+00:40  Sobre a tampa, Lume abre a bexiga de aniversário com dois dedos. O material enrugado projeta uma sombra curta.
+00:41  A luz percorre uma ruga e para no gargalo. Lume gira a peça para o público reconhecer a abertura.
+00:42  Uma asa segura o gargalo; a outra desamassa o corpo da bexiga. Ouve-se a borracha roçar de leve.
+00:43  O rosto aparece atrás da bancada e inspira. A mão continua em quadro para mostrar que o objeto permanece preso.
+00:44  Lume encosta o bico ao gargalo. O tecido do boné oscila um pouco e assenta.
+00:45  O primeiro sopro abre o fundo da bexiga, que deixa de cair sobre a madeira.
+00:46  No segundo sopro a silhueta arredonda. O reflexo comprido da janela do quiosque muda de curvatura.
+00:47  O diâmetro cresce mais um pouco. A asa livre se prepara para pinçar a abertura.
+00:48  Os dedos fecham o gargalo antes de o bico se afastar. A bexiga conserva o volume.
+00:49  Um leve balanço do objeto se dissipa. A luz recorta a mão que ainda veda a ponta.
+00:50  A câmera entra num detalhe do flanco amarelo. Uma seção ilustrada da borracha ocupa metade da tela.
+00:51  Uma janela de corte revela pontos esquemáticos de ar que já se movem em várias direções.
+00:52  Dois pontos encontram lados diferentes da parede interna. Pequenos traços de impacto acendem apenas onde houve contato.
+00:53  O foco segue um terceiro ponto que bate embaixo; a curvatura inferior também recebe força.
+00:54  A câmera contorna o balão até a parte de cima, onde novas colisões mostram que o efeito também ocorre ali.
+00:55  O desenho se abre e revela vários contatos ao mesmo tempo. Suas direções acompanham as normais locais da membrana.
+00:56  Pontos externos batem no lado de fora também. A diferença entre dentro e fora permanece à vista.
+00:57  Ao fundo, o olho de Lume se move da parede esquerda à parede direita, seguindo as forças.
+00:58  O movimento desacelera só para destacar um quadradinho desenhado sobre a parede. Ele delimita uma pequena área.
+00:59  A câmera se aproxima desse quadrado no início da frase sobre pressão. As demais marcas perdem contraste.
+
+A04 · Um pedaço da parede  [01:00–01:20)
+Cenário: Área de referência e jato na asa.
+Câmera: Macro da superfície que retorna ao plano da bancada.
+Paleta: Amarelo sobre violeta.
+Kit de arte: Duas amostras quadradas de igual área, setas normais à parede, palma da asa e três penas com pivôs próprios; acetato translúcido.
+Som: Silvo curto do jato e leve vibração das penas. A queda do silvo acompanha a saída do ar.
+01:00  O contorno do quadrado se firma. Por ele passam os breves brilhos dos impactos internos.
+01:01  A cada colisão, aparece uma curta haste perpendicular ao quadrado. A haste volta a zero entre os impactos.
+01:02  Vários impulsos, vistos ao longo de um instante, dão lugar a uma única seta média sobre aquela área.
+01:03  Um segundo quadrado de igual tamanho surge ao lado para tornar visível a ideia de comparar a mesma área.
+01:04  A mão de Lume traça o lado de um dos quadrados. O olho acompanha o traço, enquanto os impactos continuam.
+01:05  No primeiro quadrado fica a indicação discreta “mesma área”; a seta permanece distinguível do contorno da borracha.
+01:06  A palavra “pressão” aparece na margem do corte quando o narrador a pronuncia. Segure para leitura.
+01:07  A indicação se integra à borda amarela, e o reflexo da superfície volta a mostrar o objeto fechado na mão.
+01:08  A câmera recua até caberem o gargalo e a outra asa. Lume vira a palma para a abertura.
+01:09  Os dedos afrouxam o gargalo mantendo a base segura. O primeiro sopro desvia uma pequena pena da palma.
+01:10  A pena seguinte dobra com um ligeiro atraso. O jato é indicado pelo movimento real das penas e um breve silvo.
+01:11  O corpo da bexiga contrai suavemente; uma dobra corre de um lado para o outro à medida que o ar sai.
+01:12  Lume aproxima por um instante a palma e sente o jato num ponto menor. A sombra entre o bico e a mão aumenta.
+01:13  A câmera segue a direção da saída até o rosto curioso e volta por foco ao gargalo.
+01:14  O sopro perde força, a pena retorna e a mão continua segurando a bexiga. O som acompanha essa queda.
+01:15  Uma pequena folha de acetato ilustrado desliza no quadro, como uma lembrança visual da bexiga ainda cheia.
+01:16  O desenho da bexiga cheia coincide com a silhueta anterior. Um contorno tracejado identifica a comparação com o instante anterior.
+01:17  À esquerda do corte fica “dentro”; do outro lado da pele aparece “fora”. A câmera dá tempo para localizar ambos.
+01:18  Sobre áreas iguais, setas opostas indicam a pressão dos dois lados. A seta interna é discretamente mais comprida.
+01:19  A membrana distendida permanece visível entre as setas. A composição fixa deixa comparar os comprimentos.
+
+A05 · Da mão ao planeta  [01:20–01:40)
+Cenário: Saída pelo gargalo e mudança de escala.
+Câmera: Travelling pelo jato, depois recuo contínuo.
+Paleta: Amarelo, coral, azul profundo.
+Kit de arte: Seção de bexiga com interior e exterior, caixa, guarda-sol circular, litoral em três escalas e arco atmosférico sem corte abrupto.
+Som: Um toque na comparação, depois transforme o fim do sopro em ambiente costeiro durante o recuo.
+01:20  Lume acompanha com o dedo o lado interno de maior pressão e para no gargalo.
+01:21  O desenho vira alguns graus para alinhar a abertura com a mão que sentiu o sopro.
+01:22  Sobre a abertura liberada, um pequeno traço se desloca do interior para o exterior, no sentido do jato.
+01:23  A câmera inclui o contorno externo e seus impactos. O lado de fora também contém ar.
+01:24  Um segundo traço segue o primeiro sem cobrir as setas comparativas. O som de tecido retoma o lugar do silvo.
+01:25  Lume marca a direção do jato com a asa. O gargalo real coincide com o do esquema.
+01:26  Na palavra “DIFERENÇA”, as duas setas de pressão ficam nítidas juntas. Um toque musical, curto e sem brilho adicional.
+01:27  A ponta de uma pena se move no momento em que sai o ar. O esquema se recolhe pela borda do gargalo.
+01:28  A bexiga já murcha fica presa sob a mão. O objeto da experiência permanece sobre a bancada.
+01:29  Num recuo, a própria bancada revela ser uma caixa na praia; a paleta fria do mar volta pelas laterais.
+01:30  A câmera sobe acima do guarda-sol. Ele passa a ser um círculo amarelo entre os telhados do quiosque.
+01:31  A linha da costa se curva no horizonte. O som da madeira se dissolve num ambiente mais amplo.
+01:32  Nuvens projetam pequenas sombras sobre o litoral, enquanto a costa encolhe embaixo da câmera.
+01:33  Na fala sobre a atmosfera, uma camada azul envolve o horizonte curvo e mantém a costa reconhecível.
+01:34  A câmera continua seu recuo acompanhando a curvatura. O azul se rarefaz em direção ao espaço.
+01:35  Um perfil lateral da Terra aparece, com o litoral marcado por uma pequena enseada identificável pela forma.
+01:36  O aro azul continua ao longo da borda do planeta. Mar e continente ficam por baixo dessa camada.
+01:37  A faixa se ilumina só pelo lado do Sol. O contorno noturno fica nítido contra o espaço escuro.
+01:38  O nome “atmosfera” acompanha o arco por fora; uma linha fina aponta para a camada de ar.
+01:39  Lume e a bancada reaparecem como uma vinheta pequena na própria enseada, ligando o planeta ao experimento.
+
+A06 · O empurrão invisível  [01:40–02:00)
+Cenário: Seção de ar perto da superfície; experimento idealizado.
+Câmera: Descida da órbita para duas janelas de mesma altitude.
+Paleta: Azul profundo e turquesa.
+Kit de arte: Duas janelas à mesma altura, discos de área igual, dois vetores opostos, vetor resultante, volume de ar com borda móvel; régua fixa.
+Som: Pulsação discreta na comparação e uma nota curta quando fica visível a diferença.
+01:40  O arco rotulado permanece em quadro enquanto a câmera começa a descer em direção à enseada.
+01:41  Uma nuvem passa em primeiro plano e encobre a transição ao perfil local da costa.
+01:42  O chão vira uma linha contínua. Uma segunda linha, horizontal e tracejada, é desenhada acima dele.
+01:43  Duas janelas quadradas pousam sobre essa segunda linha; os centros coincidem em altura.
+01:44  Uma régua comum entre elas confirma o alinhamento. O mar continua à esquerda no fundo.
+01:45  Na expressão “à mesma altura”, os centros das duas janelas piscam uma única vez, juntos.
+01:46  Pela janela esquerda, vê-se um pequeno disco imaginário de área fixa atingido pelo ar.
+01:47  A janela direita mostra o mesmo disco, de perfil. A área é idêntica para que a comparação tenha sentido.
+01:48  A câmera enquadra os dois instrumentos de frente. As respostas médias se estabilizam em posições diferentes.
+01:49  Acende “maior” do lado esquerdo. As duas leituras continuam lado a lado, sem unidades ou números inventados.
+01:50  Acende “menor” do lado direito. O cenário ao fundo perde saturação para facilitar a leitura.
+01:51  Um pequeno volume de ar destacado no centro recebe duas setas de sentidos opostos.
+01:52  A seta da esquerda, exercida sobre a face esquerda, é um pouco maior. O volume ainda está centralizado.
+01:53  As duas setas se sobrepõem embaixo do desenho para comparar seus comprimentos.
+01:54  O trecho de seta que sobra aponta para a direita. Uma breve nota grave marca a descoberta.
+01:55  O volume começa a se deslocar para a direita seguindo o empurrão resultante naquele instante.
+01:56  Seus vizinhos acompanham o deslocamento. A linha de altura continua fixa como referência.
+01:57  As setas de comparação perdem contraste; a seta resultante continua claramente horizontal.
+01:58  O rastro encurta e a câmera segue o movimento em vez de acrescentar novos símbolos.
+01:59  À direita surge uma ponta de fita coral na altura da trajetória, preparando o retorno ao mundo real.
+
+A07 · A mesma praia, mais cedo  [02:00–02:20)
+Cenário: Fecho da definição e volta visual à manhã.
+Câmera: Travelling horizontal, transição pela sombra do farol.
+Paleta: Turquesa e dourado pálido.
+Kit de arte: Toldo de franjas com pivôs distintos, farol no mesmo eixo, máscara de sombra longa, duas superfícies contínuas e placa de luz matinal.
+Som: Franjas no primeiro plano; mudança de ambiência marca a manhã sem introduzir fala.
+02:00  O volume esquemático chega à fita e seu contorno desaparece. A fita dobra para a direita.
+02:01  O olho da ave entra no enquadramento. Lume percebe o movimento antes de erguer a asa.
+02:02  A câmera se afasta e o esquema dá lugar ao quiosque. A ação mantém o mesmo eixo horizontal.
+02:03  Ao ouvir “o movimento do ar”, uma fileira de franjas costuradas no toldo inclina na mesma direção.
+02:04  A câmera corre por baixo das franjas, de uma ponta do toldo à outra.
+02:05  A última franja revela o rosto. A palavra “vento” entra no pequeno vão de céu, sem cobrir as penas.
+02:06  A palavra sai na passagem da sombra do farol. O som da brisa atravessa o corte.
+02:07  A sombra cobre a bancada como um ponteiro largo. O espectador reconhece o formato do farol.
+02:08  Na caixa de praia, um pequeno desenho da enseada coincide com a enseada vista de cima.
+02:09  O mapa ilustrado ocupa a tela; o contorno da sombra começa a recuar para indicar uma volta no tempo.
+02:10  Na frase “Agora voltemos à praia”, a sombra percorre a areia no sentido inverso ao da passagem do dia.
+02:11  A imagem para com luz baixa de manhã e sombra longa. Aparece por um momento “naquela manhã”.
+02:12  A vista baixa revela água à esquerda e faixa de areia à direita sob o mesmo horizonte.
+02:13  Uma onda apaga a legenda ao passar por sua posição gráfica. O mar da manhã soa mais distante.
+02:14  O disco do Sol fica visível acima da enseada. Uma asa aberta sombreia os olhos de Lume.
+02:15  Duas faixas iguais de luz alcançam ao mesmo tempo a areia e a água; são incidência solar, não vento.
+02:16  O brilho sobre a água se espalha em reflexos quebrados. A areia recebe um brilho fosco contínuo.
+02:17  O quiosque fica menor no fundo enquanto a câmera aproxima o encontro das duas superfícies.
+02:18  Um corte ao nível da água mostra reflexos chegando a uma faixa rasa e a areia seca aquecendo ao lado.
+02:19  As duas superfícies ocupam metades iguais do quadro. O sol permanece comum às duas.
+
+A08 · O mesmo sol, duas respostas  [02:20–02:40)
+Cenário: Comparação terra/água; passagem para a escala do ar.
+Câmera: Tela contínua dividida pela linha natural da costa.
+Paleta: Âmbar em terra, ciano sobre a água.
+Kit de arte: Grãos de areia em corte, superfície de água laminada, duas amostras de cor, parcela pontilhada com seis marcadores e contorno inicial fantasma.
+Som: Água ao toque da asa; reduza o ambiente durante a ampliação para dar clareza à explicação.
+02:20  O tom da areia começa a ficar mais quente antes que mude o da água. O quadro conserva a comparação.
+02:21  Na areia, Lume pousa por um instante o dorso da asa e o recolhe. O movimento tem o pequeno atraso de quem foi surpreendido.
+02:22  A mesma asa toca a água. A expressão se alivia e um círculo de ondulação se afasta.
+02:23  Dois pequenos discos de cor, desenhados como amostras na margem, acompanham as superfícies.
+02:24  O disco da areia ganha laranja antes do disco da água. Ambos continuam iluminados pelo mesmo Sol.
+02:25  Um travelling aproxima a câmera da primeira camada acima da areia, mantendo a água no canto.
+02:26  No contato com os grãos, um agrupamento de pontos ganha movimento térmico mais agitado, em várias direções.
+02:27  O calor passa dos grãos às camadas de ar vizinhas, com um atraso visível entre as camadas ilustradas.
+02:28  A câmera acompanha essa passagem subindo um pouco. O chão permanece na base do quadro.
+02:29  As cores alcançam uma pequena porção de ar delimitada por linha pontilhada, permeável e imaginária.
+02:30  Dentro dela ficam visíveis seis pontos de referência para acompanhar a mesma porção.
+02:31  Do outro lado da costa, outra porção ainda fresca oferece comparação em segundo plano.
+02:32  Uma borda desfocada esconde o fundo e deixa visíveis os seis pontos acima da areia.
+02:33  Na expressão “se expande”, o contorno pontilhado começa a crescer ao redor desses mesmos seis pontos.
+02:34  Os pontos aumentam seu espaçamento. Seu tamanho desenhado continua igual.
+02:35  A câmera permanece parada para que o aumento de espaço seja do volume e não do zoom.
+02:36  Marcas discretas mostram onde estava a borda antes. O volume novo ultrapassa aquela referência.
+02:37  A porção de ar fresco reaparece ao lado. O olho consegue comparar os espaços ocupados.
+02:38  A silhueta do farol retorna através da transparência, situando a ampliação na praia.
+02:39  Os seis pontos continuam reconhecíveis quando a borda antiga se apaga. O desenho prepara a subida.
+
+A09 · Se sobe, por que bate de lado?  [02:40–03:00)
+Cenário: Parcela quente e enigma no rosto.
+Câmera: Macro que abre para um perfil único.
+Paleta: Laranja, azul suave, fita coral.
+Kit de arte: Porção quente em expansão, parcela fresca, haste marcada no farol, perfil de Lume em foco duplo, areia para desenhar duas direções.
+Som: Realce lateral único na palavra LADO; retire a pulsação musical para a pergunta.
+02:40  A palavra “densidade” surge junto à porção mais espalhada. Um colchete gráfico mede só o espaço que ela ocupa.
+02:41  Os seis pontos da porção aquecida fazem o percurso juntos. Uma amostra fresca próxima conserva maior concentração.
+02:42  A fronteira pontilhada aquecida sobe um pouco em relação à referência fixa no farol.
+02:43  Uma segunda marca no farol evidencia a subida. O horizonte permanece horizontal.
+02:44  As linhas pontilhadas se desfazem e dão lugar a um traço ascendente estilizado sobre a areia.
+02:45  O traço passa por trás de uma estação de observação de madeira que Lume montou ao lado do quiosque.
+02:46  A asa acompanha o traço de baixo para cima. O olhar chega um instante depois.
+02:47  A câmera dá espaço acima do boné; a coluna que sobe à direita e o mar à esquerda cabem no mesmo plano.
+02:48  O primeiro plano recupera a cor da fita. Ela aponta para a direita enquanto o traço ao fundo sobe.
+02:49  Uma mudança de foco alterna do traço ascendente para a fita horizontal.
+02:50  Lume olha para cima e depois, sem mover a cabeça, de lado para o boné. A música deixa uma pergunta aberta.
+02:51  Ao começar a pergunta da narração, a ave desenha no ar uma linha vertical com um dedo.
+02:52  O espectador vê o movimento de perfil, contra o farol; a mão para no alto.
+02:53  O tecido do boné atravessa a linha do dedo na horizontal. As duas direções formam um ângulo legível.
+02:54  Lume tenta seguir ambas com os olhos e levanta uma sobrancelha. Meio compasso de humor, sem fala adicional.
+02:55  A câmera chega à bochecha. A ponta de uma pena se dobra lateralmente, como na abertura.
+02:56  Na palavra “LADO”, um sopro espacial curto vai da esquerda para a direita sob a voz.
+02:57  O dedo apontado para cima e a pena dobrada ficam simultaneamente nítidos. Segure a evidência.
+02:58  Um desenho feito pela própria asa na areia registra duas marcas: uma para cima, outra para a direita.
+02:59  A câmera enquadra o espaço que falta entre as duas marcas. A pergunta termina sem revelar a ligação.
+
+A10 · A câmera pega carona no alto  [03:00–03:20)
+Cenário: Corte transversal da enseada.
+Câmera: Do desenho na areia ao perfil de toda a atmosfera costeira.
+Paleta: Índigo e âmbar.
+Kit de arte: Perfil inteiro da enseada, maquete em corte, traço ascendente, caminho superior em leque, coluna fixa sobre a terra e vinheta do boné.
+Som: Mar audível durante a pausa. Um som de ar acompanha a curva alta sem encobrir a voz.
+03:00  Durante a pausa da pergunta, a onda afasta um grão entre as duas marcas. A trilha recua até restar a arrebentação.
+03:01  A mão interrompe o desenho. Um reflexo de luz na marca vertical convida a segui-la.
+03:02  A câmera atravessa a marca como se ela fosse o limite de uma maquete. Surge a lateral da praia em camadas.
+03:03  O enquadramento se fixa com mar à esquerda, praia à direita e farol pousado sobre a mesma faixa de costa.
+03:04  Em “Acompanhe o caminho”, um contorno âmbar fino escolhe uma porção de ar acima da areia.
+03:05  Em vez de cortar, a câmera acompanha esse contorno desde o pé do farol.
+03:06  Sobe no enquadramento a primeira porção; a marca na parede do farol ajuda a julgar sua altura.
+03:07  Mais duas trajetórias próximas entram discretamente em profundidade e sustentam a ideia de uma camada aquecida.
+03:08  Em “sobre a areia”, um retorno breve ao plano aberto mostra que o ramo ascendente está do lado terrestre.
+03:09  O traço sobe acima do topo do farol. A faixa de areia continua visível abaixo para orientar o espectador.
+03:10  Uma haste de observação no topo do farol passa por trás do traço e sai do enquadramento.
+03:11  A câmera ganha altura sem inclinar o horizonte. O telhado encolhe sob o quadro.
+03:12  Na altitude maior, o traço se abre em leque. Parte dele começa a curvar para a esquerda.
+03:13  Na fala “Lá no alto”, a câmera percorre essa curva e encontra mar aberto onde antes havia areia.
+03:14  Duas alturas ficam simultaneamente visíveis: o trajeto alto segue para o mar, enquanto a linha da praia permanece identificável.
+03:15  Uma pequena janela no canto mostra a silhueta do boné embaixo, ainda sem desenhar a resposta perto do chão.
+03:16  A curva se alonga em direção à boia. O som fino de ar sobe e volta a baixar sob a voz.
+03:17  A cauda do traço cruza a projeção da linha costeira em direção ao mar; a câmera preserva o eixo.
+03:18  Uma parte da faixa colorida sai da coluna vertical sobre a terra. As laterais dessa coluna aparecem em pontilhado.
+03:19  A câmera segura a saída do traço, preparando a pergunta implícita sobre quanto ar ficou sobre a praia.
+
+A11 · Quanto ar ficou sobre a areia?  [03:20–03:40)
+Cenário: Colunas imaginárias e duas cápsulas de pressão.
+Câmera: Plano frontal comum às duas bases.
+Paleta: Ardósia azul e ocre.
+Kit de arte: Colunas pontilhadas de base igual, dois instrumentos de cápsula com escala comum, ponteiros e referências anteriores em camadas independentes.
+Som: Um único clique mecânico suave marca a pequena mudança do ponteiro terrestre.
+03:20  Um contorno vertical maior abrange o ar sobre a areia. Sua base ocupa uma largura conhecida no chão.
+03:21  Na frase “diminui a quantidade”, o traço que acompanhamos atravessa a lateral superior dessa coluna terrestre.
+03:22  O destaque acompanha o traço para fora e deixa aparecer os demais pontos ainda presentes na coluna.
+03:23  A câmera volta à coluna inteira para mostrar ar tanto embaixo quanto em cima, inclusive depois da saída.
+03:24  A coluna análoga sobre a água aparece com base de igual largura e laterais igualmente pontilhadas.
+03:25  Dois pequenos instrumentos idênticos surgem em ampliações das bases, ambos no mesmo nível de referência junto à costa.
+03:26  Uma janela amplia a cápsula flexível do aparelho terrestre; ela reage ligeiramente à mudança de pressão.
+03:27  Um ponteiro ligado à cápsula se desloca um pouco. A escala fica sem números e preserva a referência anterior.
+03:28  A indicação “menor” aparece junto à base terrestre quando a voz chega à queda da pressão na areia.
+03:29  Reenquadre incluindo o outro aparelho. Pela escala comum, os valores podem ser comparados num só olhar.
+03:30  A borda da coluna se apaga parcialmente, deixando o céu e as aves distantes visíveis através dela.
+03:31  Um pequeno risco de memória no mostrador terrestre revela a diferença em relação ao instante anterior.
+03:32  A silhueta do farol funciona como divisória suave entre leitura ampliada e paisagem.
+03:33  A câmera desloca o foco ao aparelho perto da água enquanto a seta do instrumento terrestre continua visível.
+03:34  Na fala sobre a superfície do mar, o instrumento marítimo ganha contorno ciano.
+03:35  Seu ponteiro fica um pouco acima da leitura terrestre na mesma escala. A linha do nível comum permanece.
+03:36  A palavra “maior” aparece no lado do mar. Lume compara esquerda e direita seguindo com o olhar.
+03:37  As duas indicações se aproximam na composição por um recuo de câmera; os instrumentos não mudam de lado.
+03:38  Pequenas marcas alinhadas ao solo ligam visualmente as duas regiões. O ramo do alto ainda aponta à esquerda.
+03:39  Um fio ciano começa a nascer junto à superfície do mar, à esquerda da boia.
+
+A12 · O caminho que faltava  [03:40–04:00)
+Cenário: Ar fresco próximo da superfície.
+Câmera: Travelling com o fluxo em direção ao rosto inicial.
+Paleta: Ciano luminoso e coral.
+Kit de arte: Ramo marítimo junto à superfície, boia, franja, capim e bochecha em distâncias sucessivas; sobreposição da circulação costeira inteira.
+Som: Acompanhe o avanço pelas três texturas e devolva o primeiro som de tecido ao rosto.
+03:40  O fio junto à água ganha uma cabeça de seta na direção da areia, à direita.
+03:41  O fio passa à frente do aparelho do lado de maior pressão; a indicação continua legível por um instante.
+03:42  A câmera acompanha o avanço horizontal. No alto e ao fundo ainda se distingue o fluxo oposto.
+03:43  O movimento alcança a boia. Sua bandeirola se inclina para a direita enquanto o casco acompanha uma onda.
+03:44  A câmera ultrapassa a boia e segue a fita que representa o ar sobre a água, sem entrar na onda.
+03:45  O traço cruza a linha da espuma. A onda recua para a esquerda ao mesmo tempo que o vento segue para a direita.
+03:46  O capim da duna reage ao sopro por etapas, começando pelos caules mais expostos.
+03:47  O ar chega à franja do guarda-sol, que dobra na mesma direção da bandeirola.
+03:48  A câmera abre por um instante: o traço ascendente sobre a terra e o ramo alto explicam a origem do trecho horizontal.
+03:49  As três partes ficam legíveis no mesmo quadro. Um retorno difuso sobre o mar sugere a circulação completa.
+03:50  O esquema se dilui na paisagem. Até a cor do traço ciano passa para o brilho da fita verdadeira.
+03:51  Em “quando ele passa por você”, a câmera chega de novo à bochecha de Lume na posição do começo.
+03:52  A primeira pena do rosto se dobra. A seguinte reage com um pequeno atraso já conhecido pelo espectador.
+03:53  Os olhos se fecham de prazer. Um sopro curto passa em estéreo como no segundo inicial.
+03:54  O rótulo “brisa marítima” entra no vão entre o rosto e a boia; a origem no mar permanece visível.
+03:55  A fita coral acompanha o rótulo sem encobri-lo. O diagrama já desapareceu.
+03:56  O rótulo sai com um recuo de câmera. O farol, a ave e a boia voltam a caber no mesmo plano.
+03:57  Uma faixa dourada aparece na água. Lume nota a sombra alongada da bancada.
+03:58  O reflexo comprido do Sol encontra a silhueta da boia. Começa a mudança para tons de fim de tarde.
+03:59  Na pergunta sobre o pôr do sol, o disco solar chega à linha do horizonte. A textura musical perde os agudos.
+
+A13 · A praia muda de turno  [04:00–04:20)
+Cenário: Pôr do sol sem inverter a composição.
+Câmera: Câmera fixa em duas superfícies e elipse temporal.
+Paleta: Violeta, cobre e azul-noite.
+Kit de arte: Sol poente, facho do farol, sombras longas, discos de comparação térmica, versão noturna de ambos os ramos e capim de direção reversível.
+Som: A música perde agudos; a trégua do tecido antecede a mudança de sentido.
+04:00  O disco solar termina de descer. O farol acende uma janela pequena do lado direito.
+04:01  A última faixa amarela deixa a areia. A linha da água conserva um reflexo quente mais longo.
+04:02  Na pausa breve, a fita perde tensão e pende quase na vertical. A câmera permanece firme.
+04:03  Na fala sobre a terra esfriar, o mesmo disco de amostra usado pela manhã volta sobre a areia.
+04:04  O tom âmbar da amostra terrestre migra para violeta. A água muda mais lentamente.
+04:05  A ave experimenta a areia com o pé e agora o mantém pousado, ecoando a corrida do início.
+04:06  Lume encosta outra vez a asa na água. A luz de cobre insiste sobre as ondulações.
+04:07  As amostras aparecem lado a lado, sempre água à esquerda e areia à direita.
+04:08  Uma sombra longa some da praia e estrelas discretas aparecem na parte alta, indicando passagem de tempo.
+04:09  A fita suspensa oscila perto do centro e volta a pender. A inversão ainda não está completa.
+04:10  A câmera se eleva lentamente e recupera o mesmo corte transversal da circulação diurna.
+04:11  O tom mais quente está agora junto à água quando a narração introduz a condição para a inversão.
+04:12  Sobre o mar, a faixa de ar relativamente mais aquecida ganha relevo e começa a subir.
+04:13  O traço noturno ascende à esquerda; a torre do farol continua à direita para evitar confusão de eixo.
+04:14  O ramo alto se prolonga para a direita, sobre terra. As setas noturnas têm contorno tracejado além da cor própria.
+04:15  Uma onda atravessa a base do quadro independentemente das setas da atmosfera.
+04:16  Sobre a areia, o traço de retorno perde altura. O foco desce devagar até a faixa próxima à superfície.
+04:17  O capim no lado terrestre quase se endireita. Uma nova inclinação aparece agora para a esquerda.
+04:18  O ponteiro do aparelho terrestre fica ligeiramente acima do marítimo na comparação noturna de mesma altura.
+04:19  A fita do boné termina de virar para a esquerda. A ave muda o olhar, mantendo o corpo no mesmo lugar.
+
+A14 · Quem manda na fita agora?  [04:20–04:40)
+Cenário: Brisa noturna e recapitulação por associação.
+Câmera: Repetição do primeiro enquadramento, eixo preservado.
+Paleta: Índigo, coral e luar.
+Kit de arte: Um par dia/noite com coordenadas coincidentes, lente com máscara móvel, três folhas de acetato e um risco manuscrito que une seus conteúdos.
+Som: Vento noturno discreto e acorde de resolução quando a bandeira aponta para o mar.
+04:20  Na fala “Perto da superfície”, a seta junto ao chão parte da areia em direção ao mar.
+04:21  A ponta da seta passa pelo capim e alcança a fita de Lume. Ambas se curvam para a esquerda.
+04:22  O vento passa pela franja do mesmo guarda-sol, vista à distância. Ela acompanha o novo sentido.
+04:23  O rastro ganha a espuma, mas continua horizontal acima dela. Escuta-se uma ondulação à parte.
+04:24  A bandeira da boia se estica para a esquerda no exato lugar em que apontara à direita durante o dia.
+04:25  A câmera afasta os detalhes e mostra a ordem das três testemunhas: boné, guarda-sol, boia.
+04:26  O ramo alto ainda segue para a terra no fundo. A seta baixa se distingue dele pela posição e pelo tracejado.
+04:27  Lume aponta da terra para o mar com a asa. Um único acorde resolve a inversão.
+04:28  Na fala correspondente entra “brisa terrestre”. O nome fica próximo do solo de onde vem o ar.
+04:29  O quadro conserva a leitura e o gesto. Na água, o reflexo da janela do farol se alonga.
+04:30  Um reflexo claro vira a borda de uma pequena lente ilustrada; dentro dela aparece o dia sobre o mesmo litoral.
+04:31  A lente atravessa a fita: no lado diurno aponta à direita, no noturno à esquerda. As geografias coincidem.
+04:32  Na pergunta final, Lume aproxima duas folhas transparentes desenhadas ao longo da experiência.
+04:33  A primeira folha mostra o Sol acima de terra e mar. A segunda traz a direção do vento junto à superfície.
+04:34  A ave deixa as folhas separadas por um instante. Falta ligar o aquecimento ao movimento.
+04:35  O movimento circular do Sol na primeira folha preenche a lente. A praia volta ao dourado da tarde.
+04:36  Na menção ao aquecimento desigual, aparecem a areia seca e a água sob a mesma faixa de luz.
+04:37  A amostra da areia aquece primeiro. A amostra da água responde com atraso, no mesmo enquadramento.
+04:38  A câmera se aproxima do ar acima das superfícies e encontra de novo as porções representadas por pontos.
+04:39  A porção quente ocupa mais espaço. A forma coincide com o começo do ramo ascendente do circuito.
+
+A15 · A resposta passa pelo rosto  [04:40–05:00)
+Cenário: Síntese da causa e retorno ao primeiro frame.
+Câmera: Match cuts por formas e último plano de reação.
+Paleta: Âmbar, ciano e coral.
+Kit de arte: Três acetatos sobrepostos, máscara de passagem pela fita, reprise da boia, plano final da bochecha e ondas que se afastam no fundo.
+Som: Recupere o motivo sonoro inicial; encerre com uma onda e a cauda curta do tecido, dentro do filme.
+04:40  O ramo ascendente cresce sobre a terra. Sua ponta faz a curva para o mar na parte alta.
+04:41  Um pequeno trecho desse fluxo sai da coluna sobre a areia, como no experimento das duas bases.
+04:42  Em “diferenças de pressão”, as duas bases aparecem com as leituras lado a lado, na mesma escala.
+04:43  A leitura terrestre cai ligeiramente. A leitura marítima fica relativamente mais alta.
+04:44  A distância gráfica entre os ponteiros vira duas marcas sobre a folha que Lume deixou incompleta.
+04:45  A ave encaixa a folha das pressões entre o desenho do Sol e a folha do vento. A cadeia de causas fecha.
+04:46  A câmera percorre as três folhas uma só vez, da incidência do Sol até a região de menor pressão.
+04:47  Na ênfase sobre a diferença, a diferença entre as setas das duas faces reaparece por um instante.
+04:48  A seta resultante horizontal se destaca. O percurso termina de sair da área sobre a água na direção da praia.
+04:49  As folhas tornam-se transparentes, revelando a boia real por trás do desenho correspondente.
+04:50  A bandeira da boia se abre para a direita. O horizonte permanece nivelado e o som de tecido reaparece.
+04:51  O guarda-sol acompanha o sopro. A câmera segue seu efeito até o protagonista.
+04:52  A fita coral ganha tensão e atravessa a lente; seu movimento retoma a abertura sem repetir o plano inteiro.
+04:53  Na última frase sobre aquela tarde, surge o rosto de Lume, agora com a caixa e a bexiga guardada ao fundo.
+04:54  Lume fecha um olho e estende a asa no caminho do vento. A pena mais externa dobra de leve.
+04:55  Uma sobreposição muito discreta reconstitui o ramo alto e o baixo ao fundo, deixando a ave em primeiro plano.
+04:56  A sobreposição desaparece. O que ainda permite ver o vento são a pena, a franja e a bandeira da boia.
+04:57  No reencontro da palavra “rosto” com a imagem, Lume tira a asa da frente e deixa o ar alcançar a bochecha.
+04:58  Sem corte, a fita descreve um último arco que emoldura o mar. A música resolve com a mesma nota do início.
+04:59  A câmera sustenta olho, boia e fita numa composição legível até o último quadro; o som de tecido e a onda terminam dentro do segundo.
+
+CADERNO TÉCNICO DO PROJETO
+As especificações gerais de arte e animação abaixo foram conservadas no idioma do prompt-base para uso com a equipe de produção. Toda voz e todo texto visível ao público são em português brasileiro. As referências estéticas servem como princípios de composição e movimento; todas as ilustrações e desenhos do episódio devem ser originais.
+
+REFERÊNCIA VISUAL E PRÉ-PRODUÇÃO
+Se o clipe de referência descrito no projeto estiver disponível, confira-o quadro a quadro: o prompt-base o identifica como uma referência visual de cerca de 107 s, 1280 × 720 a 60 fps, sem áudio disponível para análise. Extraia a paleta aproximada, folha de contatos, padrões de câmera, desenho de personagem, recortes em profundidade e transições. Aplique esses achados às cenas costeiras desta decupagem. Caso o clipe não esteja acessível, use a arte existente e as regras de direção aqui especificadas, identificando a referência efetivamente examinada.
+Emita ou atualize a ficha de Lume (frente, perfil, três quartos, costas, gestos e expressões), o mapa de planos e o inventário de camadas. Em cada bloco, associe o cue de VO, a ação por segundo, fundo/meio/frente, som, transição e kit de assets ao componente real que os renderiza. Priorize os planos-mestres de praia e de circulação: as reutilizações da fita e das três testemunhas precisam coincidir no espaço.
+Quadros-chave para o animatic: 00:01 abertura; 00:31 boia; 00:55 pressão no balão; 01:10 jato; 01:52 forças comparadas; 02:34 expansão; 02:55 direções em conflito; 03:14 ramo alto; 03:28 pressão em terra; 03:51 rosto/brisa do mar; 04:12 inversão condicional; 04:28 brisa terrestre; 04:57 rosto final.
+
+VISUAL DIRECTION
+Output: 1920×1080, 16:9, 60 FPS.
+Artwork generation: 3840×2160 where supported.
+Illustration style:
+Use detailed, colorful, flat-vector-inspired 2D illustrations.
+Characters and environments should feel like they belong to one cohesive animated universe.
+Characteristics:
+Smooth geometric shapes
+Bold silhouettes
+Minimal or no outlines
+Solid colors with carefully chosen secondary shadow colors
+Saturated colors balanced against darker backgrounds
+Soft gradients only where appropriate
+Layered environments
+Expressive nonrealistic characters
+Simplified faces with highly readable emotions
+Detailed props built from simple shapes
+Avoid photorealism, anime aesthetics, generic 3D renders, glossy AI artwork, and inconsistent illustrations.
+The world should feel playful, intelligent, and visually sophisticated.
+COLOR SYSTEM Build the palette around the reference's color relationships.
+Working colors: deep backgrounds #09134B and #180A59; royal blue #243CDB; purple #6535A8; teal and cyan #22D7DA and #33B9D7; warm orange #FF851D; pink #ED4BA4; yellow #FFD244; sky #8CAAF7. Treat these as starting approximations, not exact sampled values. Use dark blue and violet for mystery, cyan for energy or discovery, and orange and yellow for warmth, excitement, or important reveals. Every scene should have a clear dominant color. Do not randomly change palettes between shots. Use color transitions to support the story.
+
+CHARACTER DESIGN
+Create a family of original geometric characters inspired by the reference's broad character-design principles. The video uses simplified bird-like characters with strong silhouettes and expressive eyes. Use this approach when appropriate to the topic, but invent distinct characters rather than recreating existing mascots.
+Character characteristics:
+Large, simplified heads and bodies
+Rounded or geometric silhouettes
+Small wings or arms
+Expressive eyes Simple mouths or beaks
+Short legs
+Limited but expressive facial features
+Highly readable body language
+Contrasting body and accent colors
+Generate a consistent character sheet containing:
+Front view
+Side view
+Three-quarter view
+Back view
+Happy expression
+Confused expression
+Surprised expression
+Worried expression
+Walking pose
+Pointing or gesturing pose
+Every character must remain visually consistent throughout the video.
+Do not regenerate a character with different proportions, colors, or facial features from scene to scene.
+CHARACTER ANIMATION
+Animate characters using rigged body parts.
+Separate assets when needed:
+Body
+Head
+Eyes
+Eyelids
+Mouth or beak
+Wings or arms Legs
+Hands
+Accessories
+Give characters natural illustrated motion.
+Use:
+Head rotations of approximately ±3–8 degrees
+Blinking every 2.5–4 seconds
+Wing or arm gestures synchronized with narration
+Slight body bobbing
+Anticipation before significant movements
+Squash and stretch
+Subtle overshoot when landing
+Small reaction delays
+Expressive pose changes
+Characters should occasionally blink, point, turn, lean, jump, walk, and react.
+Their movements should reflect the narration.
+Avoid repetitive looping motions that have no connection to the scene.
+
+ENVIRONMENT DESIGN
+Every scene should be a complete illustrated environment, not a flat background with disconnected objects.
+Build complete settings for the shore, the field experiment, the planetary view and the coastal cross-section.
+For every scene, create at least three separate visual layers:
+Background: Sky, walls, distant buildings, atmospheric shapes.
+Midground: Main environment, machinery, furniture, plants, or architecture.
+Foreground: Characters, close objects, particles, and framing elements.
+Add appropriate environmental details.
+A tied ribbon, the buoy and the lighthouse carry spatial information. Every important object should contribute to the storytelling.
+Avoid clutter that distracts from the focal point.
+
+CINEMATIC CAMERA SYSTEM
+The reference uses motion to make flat illustrations feel cinematic.
+Recreate that approach with a virtual 2D camera.
+Use:
+Slow push-ins: Gradually move closer to important subjects.
+Pullbacks: Reveal the scale of an environment.
+Horizontal pans: Follow moving characters or reveal new information.
+Vertical camera movements: Show height, depth, and scale.
+Parallax: Move foreground, midground, and background layers at different speeds. Tracking shots: Follow characters through illustrated environments.
+Crash zooms: Emphasize surprising discoveries.
+Wide establishing shots: Introduce a new location.
+Use movement deliberately.
+Most ordinary shots should use subtle camera movement, while major reveals can have stronger motion.
+Keep all backgrounds large enough to prevent empty borders.
+Do not apply the same zoom effect to every scene.
+
+ANIMATION LANGUAGE
+This is extremely important.
+The final result must feel like a carefully animated production, not an automated slideshow.
+Use these animation principles:
+1. Anticipation
+Before a major action, create a small opposite movement.
+A character preparing to jump should crouch first.
+A machine activating should briefly compress or shake.
+2. Squash and stretch Important objects should compress and expand during movement.
+Maintain consistent visual volume.
+3. Overshoot
+Objects should travel slightly past their final position before settling. Use spring easing for playful motion.
+4. Follow-through
+Character wings, accessories, plants, and other secondary elements should continue moving briefly after the main action stops.
+5. Staggered animation Do not animate everything simultaneously.
+Have objects enter in sequence to direct attention.
+6. Secondary motion Use small environmental animations:
+Floating particles
+Blinking lights Moving machinery
+Gently swaying plants Drifting smoke
+Rotating objects
+Rippling liquids Glowing energy
+7. Smooth transformations
+Where possible, morph simple geometric shapes between related objects.
+Use shape interpolation rather than unnecessarily cutting away.
+8. Animation timing
+Render at 60 FPS.
+Use smooth continuous motion for camera movement, particles, and object travel.
+Character pose changes can use stylized timing when it improves the illustrated aesthetic.
+Avoid robotic linear interpolation.
+
+SCENE GENERATION
+Use the supplied plan as the complete shot plan covering the entire timeline from 0 to exactly 300 seconds, with no unintended gaps or overlaps. The combined duration of all scenes MUST be exactly 5 minutes. Map each scene to its production manifest using:
+Scene number
+Start and end time
+Exact narration
+Visual description
+Dominant color
+Background assets Character assets
+Foreground props
+Character movement
+Camera movement
+Transition type
+Sound effects
+Asset-generation prompt
+Generate the necessary assets separately.
+Do not make one complete flattened image and simply zoom into it.
+Create layered artwork so individual objects can move.
+ASSET GENERATION RULES
+Generate background plates without foreground characters.
+Generate characters separately using transparent backgrounds where supported.
+Use chroma green (#00B140) when transparency is unreliable.
+Keep important characters and objects away from the frame edges to allow cropping and camera movement.
+Generate individual props as isolated assets.
+Avoid baking text into AI-generated artwork.
+If text is required, create a blank sign, panel, chart, screen, or board and add the typography in code.
+Use high-resolution assets to avoid blurry edges. Maintain a consistent perspective within each scene.
+
+PROGRAMMATIC CHARACTER CUTOUTS
+Use Python, Pillow, and OpenCV to prepare character sprites.
+For chroma-green images:
+Start with:
+G - max(R,B) > 40
+Compare against the median background green.
+Select background-colored pixels connected to the image border.
+Do not remove interior green pixels automatically.
+Generate a clean alpha mask. Add a 2-pixel feathered edge.
+Suppress green spill around the character.
+Separate body components at natural joints for animation.
+If separating a head or limb leaves a visible hole, reconstruct the underlying body using inpainting or a matching illustrated shape.
+Inspect every sprite before animation.
+Never allow transparent gaps, green halos, or incorrectly cut body parts.
+
+MOTION ENGINE
+Build the animation using HTML Canvas, JavaScript, SVG, or another suitable deterministic rendering system.
+The preferred implementation is a single canvas-based animation timeline.
+Expose:
+seek(t)
+READY
+END
+EV
+Where: seek(t) renders any requested timestamp
+READY indicates that assets are loaded
+END contains the final timeline duration and MUST equal exactly 300 seconds
+EV contains narration, lip-sync, sound-effect, and animation timing events
+Each rendered frame should be a deterministic function of time.
+Create reusable functions for:
+Character movement
+Head rotation
+Eye blinking
+Limb animation
+Squash and stretch
+Object entrance
+Object rotation
+Parallax
+Camera movement
+Particles
+Glow
+Wipe transitions
+Shape morphing
+MOTION BEHAVIOR
+Use easing curves, springs, and Bézier paths.
+Avoid a uniform mechanical movement speed.
+Characters should accelerate and decelerate naturally.
+Large objects should feel heavier than small ones.
+Fast movements can include directional smears or appropriate motion blur.
+Apply camera transformations consistently across all layers.
+Keep character rigs stable when rotating or scaling.
+
+TRANSITIONS
+Use varied transitions inspired by the reference's overall pacing.
+Hard cuts: For clear changes in place or idea.
+Whip pans: For energetic movement between related settings.
+Object wipes: Let a character, planet, cloud, or large shape pass across the frame and reveal the next shot.
+Color wipes: Fill the screen with a dominant color that becomes the next environment.
+Scale transitions: Zoom through an object into a new world.
+Shape morphs: Transform one illustrated object into another.
+Bright flashes: Reserve for exceptional reveals. Avoid random transitions.
+Every transition should serve the visual narrative.
+
+TEXT AND TYPOGRAPHY
+Keep typography clean, bold, and readable.
+Use fonts such as Montserrat, Poppins, or another suitable modern geometric sans-serif.
+Use text sparingly.
+Prefer visual explanations over full-screen paragraphs.
+Text may appear on:
+Signs
+Machines
+Labels Charts
+Screens
+Illustrated documents
+Purpose-built title compositions
+Animate text using:
+Scale pops
+Spring movement
+Staggered word entrances
+Slide-ins
+Shape reveals
+Keep titles visually distinct from ordinary labels.
+Avoid covering important characters with text.
+Do not add continuous burned-in subtitles unless requested.
+
+TOOLS AND WORKFLOW
+Use the following tools when available:
+Python for automation
+OpenCV for image and frame processing
+Pillow for sprites and alpha masks
+FFmpeg for rendering and encoding
+Playwright with Chromium for browser-based frame rendering
+NumPy and SciPy for calculations
+librosa for audio analysis faster-whisper for narration timestamps
+SVG or Canvas for animation
+Before production:
+Check the installed tools.
+Identify missing dependencies.
+Install missing packages if permitted.
+Report what was installed.
+Confirm the available rendering environment.
+If the environment cannot render the requested animation, do not pretend it can.
+Provide the executable project files and the remaining production steps instead.
+
+RENDERING
+Render the finished animation at:
+Resolution: 1920×1080
+Frame rate: 60 FPS
+Duration: EXACTLY 300 seconds (5 minutes)
+Total frame count: 18,000 frames at 60 FPS
+Codec: H.264
+Encoder: libx264
+Quality: CRF 16–18
+Pixel format: yuv420p
+The final MP4 must have a verified duration of 300 seconds. Do not deliver a 60-second, 90-second, 110-second, shortened, or unfinished timeline as though it met the requirement.
+Use motion blur selectively for fast movement when supported. Before the final export, generate:
+Contact Sheet 1: Frames sampled across the beginning and middle of the video.
+Contact Sheet 2: Frames sampled across the middle and ending.
+Use at least 16 frames per sheet.
+Inspect both sheets.
+Fix:
+Inconsistent character designs
+Incorrect proportions
+Empty background areas
+Broken transparency
+Strange facial expressions
+Text overflow
+Missing props
+Unnatural camera crops
+Black frame borders
+Excessively static compositions
+Also inspect short preview clips, because contact sheets alone cannot reveal timing or motion problems.
+
+SOUND DESIGN
+Create a polished, high-quality educational documentary mix. The sound design must feel intentional, rich, clear, and professionally synchronized with the animation, not like a collection of generic sound effects.
+Use licensed or royalty-free music and effects.
+Music should feel curious, adventurous, and slightly cinematic.
+Match musical energy to the narrative, changing intensity when the story builds, reveals information, or reaches its conclusion.
+Use high-quality sound effects with clean recordings, appropriate impact, convincing texture, and precise timing. Layer effects when useful (for example, a short whoosh plus a soft impact and subtle atmosphere), while keeping each sound intelligible and appropriate to the illustrated world.
+Assign sound effects to the actual visual events and synchronize them to the corresponding frame or action: entrances, gestures, impacts, machinery, transformations, transitions, discoveries, and environmental movement. Vary the effects according to the material and scale of each event; do not repeat the same effect mechanically.
+Suggested effects:
+Soft pops for appearing objects
+Whooshes for transitions
+Sparkles for discoveries
+Mechanical sounds for animated machines
+Soft impact sounds for landings
+Ambient sounds matching the environment
+Brief musical accents for surprising reveals
+Never overwhelm the narration. The voice must remain clear, intelligible, and consistently audible above music and effects.
+Use ducking or volume automation during spoken sections, with music and effects automatically lowering when necessary.
+Use subtle ambience to give environments depth, but avoid noise, muddy frequency overlap, distortion, clipping, or excessive reverberation.
+Target an integrated loudness of approximately -14 LUFS when appropriate for the distribution platform, while preserving adequate true peak headroom.
+Avoid abrupt audio cuts. Use clean fades, natural tails, and a deliberate ending. Verify the complete mix from beginning to end.
+
+QUALITY CONTROL
+Before delivering the final video, verify:
+VISUALS
+Every scene uses the same illustration language.
+Character proportions and colors remain consistent.
+The environments feel detailed and intentional.
+There are no AI-generated visual artifacts.
+The video does not rely on static image zooms.
+ANIMATION Characters move naturally.
+Actions match narration.
+Movement uses appropriate easing.
+Transitions are visually coherent.
+There are no unexpected single-frame jumps.
+STORY
+The hook is clear.
+Every scene contributes to the explanation.
+The facts are accurate and sourced.
+The video delivers on its opening promise.
+AUDIO
+Narration is clear, natural, and correctly timed.
+Voiceover is synchronized with the visual storytelling.
+Visible speaking characters have accurate mouth/beak synchronization where applicable.
+Effects are high-quality, audible, and synchronized to the exact visual events.
+Music doesn't overpower speech.
+There is no clipping, distortion, unintended silence, or abrupt audio cutoff.
+EXPORT
+The video plays correctly from beginning to end.
+No frames are missing.
+No assets appear blurred or distorted.
+The final MP4 has the intended resolution, frame rate, EXACT 300-second duration, and complete synchronized audio.
+Verify the exported file's actual duration and audio/video streams with FFmpeg or an equivalent inspection tool.
+Fix critical problems before delivering, within the 50-minute absolute execution limit.
+
+CONFERÊNCIA E ENTREGA PELA EQUIPE QUE EXECUTAR O PROMPT
+• Verifique a tomada de voz do início ao fim, o sentido das setas, a continuidade do boné, a diferença entre movimentos do mar e do ar e a leitura das duas amostras na mesma altura. Inspecione começo, meio e fim dos 15 blocos; veja em movimento o gancho, o jato, a expansão, o ramo alto e a inversão noturna. Compare em espelho apenas os SENTIDOS das brisas; a terra e o mar ficam no mesmo lado da tela.
+• Prepare duas folhas de contato, com pelo menos 16 quadros cada, cobrindo primeira e segunda metades. Abra as folhas e os clipes de prévia. Execute os comandos reais de instalação, inicialização, build, preview e render aplicáveis. Registre falhas efetivas e corrija as reproduzíveis dentro da janela de produção.
+• Para a entrega final, confira com ffprobe ou equivalente as faixas de vídeo e áudio, 1920×1080, 60 fps constantes, duração de 300 s e 18.000 frames de vídeo. Escute a voz nas pausas, os efeitos-chave, a primeira e a última sílaba. Se houver MP4 verificado, entregue-o junto do projeto executável. Um animatic ou uma prévia deve ser identificado como tal.
+• No relatório de execução, inclua repositório e cópia/branch, composição e caminhos entregues; alterações por sequência, decisões de arte e de sincronia, arquivos principais, comandos realmente usados, resultados de testes, amostras visuais, situação do MP4 e tempo real decorrido. Informe eventuais pendências de áudio, assets ou exportação.
